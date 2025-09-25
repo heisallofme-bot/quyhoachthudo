@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>iQuyHoach — Tra cứu quy hoạch (Static)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <style>#map { height: 640px; } .leaflet-container { font-family: inherit; }</style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+<header class="bg-white shadow sticky top-0 z-40">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-gradient-to-br from-green-600 to-teal-500 rounded-md flex items-center justify-center text-white font-bold">Q</div>
+<div>
+<div class="font-semibold">iQuyHoach</div>
+<div class="text-xs text-slate-500">Tra cứu quy hoạch — demo tĩnh</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="text-sm text-slate-600">Hotline: <a href="tel:0932479191" class="font-medium text-indigo-600">093.247.91.91</a></div>
+<div id="acctBadge" class="px-3 py-1 rounded-md bg-indigo-600 text-white">FREE</div>
+<button id="openRegister" class="px-4 py-2 rounded-md border">Đăng ký</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 grid grid-cols-1 lg:grid-cols-4 gap-6">
+<!-- left controls etc. omitted for brevity -->
+</main>
+<footer class="bg-slate-900 text-slate-300 py-8"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between gap-6">
+<div><div class="font-semibold text-white">iQuyHoach</div><div class="mt-2 text-sm">Hotline: 093.247.91.91</div></div>
+<div class="flex items-center gap-4"><a href="#" class="text-sm hover:text-white">Chính sách</a><a href="#" class="text-sm hover:text-white">Điều khoản</a></div>
+</div></footer>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script>console.log('Demo static HTML loaded');</script>
+</body></html>
